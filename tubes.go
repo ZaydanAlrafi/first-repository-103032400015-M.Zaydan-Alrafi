@@ -1,3 +1,5 @@
+// Ditambahkan oleh Zaydan - 103032400015
+
 package main
 
 import "fmt"
